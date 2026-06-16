@@ -1,0 +1,271 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "username": "admin",
+      "password_hash": "$2a$10$rUZYkaD4GIwp0DSZGtejj.7LtALCBpHqLSVxlmlJvxLfisGstuj2i",
+      "name": "超级管理员",
+      "email": "admin@example.com",
+      "status": "active",
+      "created_at": "2026-06-16T20:04:26.165Z",
+      "updated_at": "2026-06-16T20:04:26.166Z"
+    }
+  ],
+  "roles": [
+    {
+      "id": 1,
+      "name": "超级管理员",
+      "code": "super_admin",
+      "description": "拥有系统全部权限",
+      "parent_id": null,
+      "is_system": 1,
+      "created_at": "2026-06-16T20:04:26.166Z",
+      "updated_at": "2026-06-16T20:04:26.166Z"
+    },
+    {
+      "id": 2,
+      "name": "普通用户",
+      "code": "user",
+      "description": "基础访问权限",
+      "parent_id": null,
+      "is_system": 1,
+      "created_at": "2026-06-16T20:04:26.166Z",
+      "updated_at": "2026-06-16T20:04:26.166Z"
+    }
+  ],
+  "permissions": [
+    {
+      "id": 1,
+      "name": "仪表盘",
+      "code": "dashboard",
+      "type": "menu",
+      "parent_id": null,
+      "path": "/dashboard",
+      "icon": "LayoutDashboard",
+      "sort": 1
+    },
+    {
+      "id": 2,
+      "name": "用户管理",
+      "code": "user:view",
+      "type": "menu",
+      "parent_id": null,
+      "path": "/users",
+      "icon": "Users",
+      "sort": 2
+    },
+    {
+      "id": 3,
+      "name": "新增用户",
+      "code": "user:create",
+      "type": "button",
+      "parent_id": 2,
+      "path": null,
+      "icon": null,
+      "sort": 1
+    },
+    {
+      "id": 4,
+      "name": "编辑用户",
+      "code": "user:edit",
+      "type": "button",
+      "parent_id": 2,
+      "path": null,
+      "icon": null,
+      "sort": 2
+    },
+    {
+      "id": 5,
+      "name": "重置密码",
+      "code": "user:reset_password",
+      "type": "button",
+      "parent_id": 2,
+      "path": null,
+      "icon": null,
+      "sort": 3
+    },
+    {
+      "id": 6,
+      "name": "启用/禁用用户",
+      "code": "user:toggle_status",
+      "type": "button",
+      "parent_id": 2,
+      "path": null,
+      "icon": null,
+      "sort": 4
+    },
+    {
+      "id": 7,
+      "name": "角色管理",
+      "code": "role:view",
+      "type": "menu",
+      "parent_id": null,
+      "path": "/roles",
+      "icon": "Shield",
+      "sort": 3
+    },
+    {
+      "id": 8,
+      "name": "新增角色",
+      "code": "role:create",
+      "type": "button",
+      "parent_id": 7,
+      "path": null,
+      "icon": null,
+      "sort": 1
+    },
+    {
+      "id": 9,
+      "name": "编辑角色",
+      "code": "role:edit",
+      "type": "button",
+      "parent_id": 7,
+      "path": null,
+      "icon": null,
+      "sort": 2
+    },
+    {
+      "id": 10,
+      "name": "删除角色",
+      "code": "role:delete",
+      "type": "button",
+      "parent_id": 7,
+      "path": null,
+      "icon": null,
+      "sort": 3
+    },
+    {
+      "id": 11,
+      "name": "权限管理",
+      "code": "permission:view",
+      "type": "menu",
+      "parent_id": null,
+      "path": "/permissions",
+      "icon": "Key",
+      "sort": 4
+    },
+    {
+      "id": 12,
+      "name": "新增权限",
+      "code": "permission:create",
+      "type": "button",
+      "parent_id": 11,
+      "path": null,
+      "icon": null,
+      "sort": 1
+    },
+    {
+      "id": 13,
+      "name": "编辑权限",
+      "code": "permission:edit",
+      "type": "button",
+      "parent_id": 11,
+      "path": null,
+      "icon": null,
+      "sort": 2
+    },
+    {
+      "id": 14,
+      "name": "删除权限",
+      "code": "permission:delete",
+      "type": "button",
+      "parent_id": 11,
+      "path": null,
+      "icon": null,
+      "sort": 3
+    },
+    {
+      "id": 15,
+      "name": "审计日志",
+      "code": "audit:view",
+      "type": "menu",
+      "parent_id": null,
+      "path": "/audit-logs",
+      "icon": "FileText",
+      "sort": 5
+    }
+  ],
+  "userRoles": [
+    {
+      "user_id": 1,
+      "role_id": 1
+    }
+  ],
+  "rolePermissions": [
+    {
+      "role_id": 1,
+      "permission_id": 1
+    },
+    {
+      "role_id": 1,
+      "permission_id": 2
+    },
+    {
+      "role_id": 1,
+      "permission_id": 3
+    },
+    {
+      "role_id": 1,
+      "permission_id": 4
+    },
+    {
+      "role_id": 1,
+      "permission_id": 5
+    },
+    {
+      "role_id": 1,
+      "permission_id": 6
+    },
+    {
+      "role_id": 1,
+      "permission_id": 7
+    },
+    {
+      "role_id": 1,
+      "permission_id": 8
+    },
+    {
+      "role_id": 1,
+      "permission_id": 9
+    },
+    {
+      "role_id": 1,
+      "permission_id": 10
+    },
+    {
+      "role_id": 1,
+      "permission_id": 11
+    },
+    {
+      "role_id": 1,
+      "permission_id": 12
+    },
+    {
+      "role_id": 1,
+      "permission_id": 13
+    },
+    {
+      "role_id": 1,
+      "permission_id": 14
+    },
+    {
+      "role_id": 1,
+      "permission_id": 15
+    },
+    {
+      "role_id": 2,
+      "permission_id": 1
+    }
+  ],
+  "auditLogs": [],
+  "permissionVersion": {
+    "id": 1,
+    "version": 1
+  },
+  "nextIds": {
+    "users": 2,
+    "roles": 3,
+    "permissions": 16,
+    "auditLogs": 1
+  }
+}
